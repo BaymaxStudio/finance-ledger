@@ -1,0 +1,26 @@
+{
+  "title": "Finance Ledger · 其他格式原件的结构化草稿",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "sha256", "account", "currency", "questions", "records"],
+  "properties": {
+    "version": {"type": "integer", "const": 1},
+    "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "account": {"type": "string", "minLength": 1},
+    "currency": {"type": "string", "pattern": "^[A-Z]{3}$"},
+    "questions": {"type": "array", "items": {"type": "string"}, "maxItems": 0},
+    "records": {"type": "array", "minItems": 1, "items": {
+      "type": "object", "additionalProperties": false,
+      "required": ["date", "amount_minor", "kind", "locator", "description"],
+      "properties": {
+        "date": {"type": "string", "format": "date"},
+        "amount_minor": {"type": "integer", "not": {"const": 0}, "minimum": -9223372036854775807, "maximum": 9223372036854775807},
+        "kind": {"enum": ["expense", "income", "transfer", "refund"]},
+        "description": {"type": "string", "minLength": 1},
+        "locator": {"type": "string", "minLength": 1},
+        "category": {"type": "string", "minLength": 1},
+        "external_id": {"type": "string", "minLength": 1}
+      }
+    }}
+  }
+}

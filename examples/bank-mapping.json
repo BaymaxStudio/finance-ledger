@@ -1,0 +1,13 @@
+{
+  "columns": {
+    "date": "日期",
+    "description": "摘要",
+    "debit": "支出",
+    "credit": "存入",
+    "external_id": "流水号",
+    "kind": "性质"
+  },
+  "account": "示例银行卡",
+  "currency": "CNY",
+  "date_format": "%Y/%m/%d"
+}

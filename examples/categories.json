@@ -1,0 +1,5 @@
+[
+  {"contains": "月票", "category": "交通"},
+  {"contains": "房租", "category": "居住"},
+  {"contains": "水电", "category": "居住"}
+]

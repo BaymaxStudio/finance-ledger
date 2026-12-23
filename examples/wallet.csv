@@ -1,0 +1,6 @@
+date,amount,account,description,category,kind,external_id,currency
+2024-04-02,-18.50,示例钱包,早间咖啡,餐饮,expense,W01,CNY
+2024-04-06,-218.00,示例钱包,三人聚餐,餐饮,expense,W02,CNY
+2024-04-09,-96.80,示例钱包,买菜,日用,expense,W03,CNY
+2024-04-10,16.80,示例钱包,退回部分货款,日用,refund,W04,CNY
+2024-04-23,-86.40,示例钱包,买书,学习,expense,W05,CNY
